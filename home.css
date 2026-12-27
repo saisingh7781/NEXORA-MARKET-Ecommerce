@@ -1,0 +1,8 @@
+.hero h1 span{background:linear-gradient(90deg,var(--accent),#f3a13b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-art:after{content:"";position:absolute;width:210px;height:210px;border:1px solid #fff9;border-radius:50%;right:15%;top:18%;box-shadow:0 0 0 26px #ffffff30,0 0 0 53px #ffffff1c}
+.promo-violet{background:linear-gradient(105deg,#f6f0ff,var(--surface) 75%)}
+.promo-blue{background:linear-gradient(105deg,#eaf8fa,var(--surface) 75%)}
+.reveal.wait{opacity:0;transform:translateY(14px)}
+.reveal{transition:opacity .45s,transform .45s}
+@media(max-width:700px){.hero-art:after{width:155px;height:155px;right:10%;top:18%}}
+@media(prefers-reduced-motion:reduce){.reveal{transition:none}}

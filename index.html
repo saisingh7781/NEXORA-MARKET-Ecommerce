@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shop everyday tech, home essentials and more at NEXORA MARKET.">
+  <title>NEXORA MARKET | Good finds, every day</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+<div class="topline"><div class="wrap topinner"><span>Delivering across India</span><span>Prices and offers are for demo only · No real purchases</span></div></div>
+<header>
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="logo" href="#home" aria-label="NEXORA Market home">NEXORA<span>market</span></a>
+    <a class="delivery" href="#catalog"><span aria-hidden="true">⌖</span><span><small>Deliver to</small><strong>India</strong></span></a>
+    <label class="search"><span aria-hidden="true">⌕</span><input id="search" placeholder="Search for products, brands and more" aria-label="Search products"></label>
+    <div class="nav-actions">
+      <button id="theme" aria-label="Toggle theme" title="Toggle theme">☼</button>
+      <button id="wishlist" aria-label="Show wishlist">♡ <span id="wishCount">0</span><small>Wishlist</small></button>
+      <button id="openCart" class="cart-button" aria-label="Open cart">🛒 <span id="cartCount">0</span><small>Cart</small></button>
+    </div>
+  </nav>
+  <div class="category-bar"><div class="wrap category-inner">
+    <a href="#catalog" class="all-departments">☰ <span>All departments</span></a>
+    <button data-cat="Audio &amp; Entertainment">Audio</button><button data-cat="Gaming Accessories">Gaming</button>
+    <button data-cat="Smart Home">Smart home</button><button data-cat="Mobile Accessories">Mobile accessories</button>
+    <button data-cat="Power &amp; Charging">Power & charging</button><button data-cat="Computer &amp; Productivity">Computers</button>
+    <button data-cat="Wearables">Wearables</button><button data-cat="Storage &amp; Connectivity">Storage</button>
+    <button data-cat="Travel &amp; Lifestyle Gadgets">Travel</button><button data-cat="Creator &amp; Streaming Equipment">Creator gear</button>
+    <a href="#best">Bestsellers</a><a href="#catalog">Today's deals</a>
+  </div></div>
+</header>
+<main id="home" class="wrap">
+  <section class="hero">
+    <div class="hero-copy"><p class="eyebrow">THE EVERYDAY FINDS EVENT</p><h1>Good finds.<br><span>Better days.</span></h1>
+      <p>From the latest tech to little home upgrades, find the things that make every day work better.</p>
+      <a class="primary cta" href="#catalog">Shop popular picks <span aria-hidden="true">→</span></a>
+      <div class="hero-note"><span>✓</span> Handy picks · Clear prices · Easy browsing</div>
+    </div>
+    <div class="hero-art" aria-label="Wireless headphones and everyday tech">
+      <div class="hero-image"></div><div class="hero-card"><small>THE TECH EDIT</small><strong>Find your<br>next favorite.</strong><a href="#trending">Shop the edit →</a></div>
+      <span class="hero-discount">Fresh picks<br><strong>from ₹349</strong></span>
+    </div>
+  </section>
+  <section class="service-strip" aria-label="Store information">
+    <div><span>🚚</span><p><strong>Delivery info upfront</strong><small>Free over ₹1,500 in this demo</small></p></div>
+    <div><span>🔒</span><p><strong>Safe demo checkout</strong><small>No payment details collected</small></p></div>
+    <div><span>↩</span><p><strong>Browse with confidence</strong><small>Cart and wishlist save on this device</small></p></div>
+  </section>
+  <section class="promos">
+    <article class="promo promo-violet"><span class="promo-icon">✦</span><div><p class="eyebrow">A LITTLE EXTRA</p><h2>10% off your basket</h2><p>Use <strong>NEXORA10</strong> on demo orders from ₹2,000.</p></div><a href="#catalog" aria-label="Shop and use the NEXORA10 demo coupon">Shop now →</a></article>
+    <article class="promo promo-blue"><span class="promo-icon">🚚</span><div><p class="eyebrow">DELIVERY, SIMPLIFIED</p><h2>Free delivery over ₹1,500</h2><p>Under that, a flat ₹49 delivery fee applies.</p></div><a href="#catalog">Find your pick →</a></article>
+  </section>
+  <section class="reveal category-lab"><div class="section-title"><div><p class="eyebrow">TEN WAYS TO LEVEL UP</p><h2>Shop by category</h2><p class="muted">Explore the gear, gadgets and smart tech that fit your world.</p></div><a href="#catalog">See everything →</a></div><div id="collections" class="collections"></div></section>
+  <section class="reveal"><div class="section-title"><div><p class="eyebrow">WHAT'S GETTING ATTENTION</p><h2>Popular right now</h2></div><a href="#catalog">Explore all →</a></div><div id="trending" class="products"></div></section>
+  <section class="reveal"><div class="section-title"><div><p class="eyebrow">CUSTOMER FAVORITES</p><h2>Bestsellers</h2><p class="muted">Popularity and review counts are illustrative demo data.</p></div><a href="#best">Discover more →</a></div><div id="best" class="products"></div></section>
+  <section class="reveal spotlight"><div class="spot-copy"><p class="eyebrow">A DAILY DISCOVERY</p><h2>Today's spotlight</h2><p>One product to explore today. The countdown is just for fun; the price won't change.</p><strong class="spot-timer">New pick in <span id="countdown"></span></strong></div><div id="spot"></div></section>
+  <section id="catalog">
+    <div class="section-head"><div><p class="eyebrow">THE NEXORA EDIT</p><h2>Shop all products</h2><p class="muted">Recognizable products, representative prices, and a checkout that stays safely in demo mode.</p></div><span id="resultCount"></span></div>
+    <div class="filters"><select id="category" aria-label="Filter by category"><option value="all">All categories</option></select><select id="sort" aria-label="Sort products"><option value="popular">Recommended</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option><option value="name">Name: A–Z</option></select></div>
+    <div id="products" class="products"></div>
+  </section>
+  <section id="recent" hidden><div class="section-title"><div><p class="eyebrow">PICK UP WHERE YOU LEFT OFF</p><h2>Recently viewed</h2></div></div><div id="recentItems" class="products"></div></section>
+  <section class="reveal stories"><div class="section-title"><div><p class="eyebrow">THE NEXORA PROMISE</p><h2>A simpler way to shop</h2></div></div><div class="quotes">
+    <blockquote><span>01</span><h3>Find it faster</h3><p>Search, browse clear categories, or sort the full collection to find what fits.</p></blockquote>
+    <blockquote><span>02</span><h3>Know the total</h3><p>See delivery and coupon savings in your cart before you reach checkout.</p></blockquote>
+    <blockquote><span>03</span><h3>Zero checkout surprises</h3><p>This is a storefront demo. No card details, payments, or real orders.</p></blockquote>
+  </div></section>
+  <section class="reveal news"><div><p class="eyebrow">A NOTE FROM NEXORA</p><h2>Good finds, straight to your inbox.</h2><p class="muted">Just a UI demo. Your email isn't sent or saved.</p></div><form id="newsForm"><input type="email" required placeholder="you@example.com" aria-label="Email address"><button class="primary">Sign me up →</button></form><p id="newsMsg" role="status"></p></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid">
+  <div class="footer-brand"><a class="logo" href="#home">NEXORA<span>market</span></a><p>A demo storefront for life's everyday upgrades.</p></div>
+  <div><h3>Shop</h3><a href="#catalog">All products</a><button data-cat="Audio &amp; Entertainment">Audio</button><button data-cat="Gaming Accessories">Gaming</button><button data-cat="Smart Home">Smart home</button></div>
+  <div><h3>Discover</h3><a href="#trending">Popular right now</a><a href="#best">Bestsellers</a><a href="#home">Back to top</a></div>
+  <div><h3>Demo store notice</h3><p>Products are real-world examples and concept names; prices, ratings and availability are illustrative. Checkout is simulated. No purchases or payments are made.</p></div>
+</div><div class="wrap footer-bottom">© NEXORA MARKET · A shopping experience demo</div></footer>
+<dialog id="cart" class="drawer" aria-labelledby="cartTitle"><div class="dialog-head"><h2 id="cartTitle">Your cart</h2><button data-close="cart" aria-label="Close cart">×</button></div><div id="cartItems" class="cart-items"></div><div id="cartSummary" class="cart-summary"></div></dialog>
+<dialog id="checkout" aria-labelledby="checkoutTitle"><div class="dialog-head"><h2 id="checkoutTitle">Checkout preview</h2><button data-close="checkout" aria-label="Close checkout">×</button></div><div id="checkoutContent"></div></dialog>
+<dialog id="quick" aria-labelledby="quickTitle"><div class="dialog-head"><h2 id="quickTitle">Product details</h2><button data-close="quick" aria-label="Close product details">×</button></div><div id="quickContent"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script><script src="home.js" defer></script>
+</body>
+</html>
