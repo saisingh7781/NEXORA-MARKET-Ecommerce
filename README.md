@@ -24,7 +24,7 @@ persistent browser storage — without relying on frontend frameworks.
 
 **Website:** [Explore NEXORA MARKET](https://saisingh7781.github.io/NEXORA-MARKET-Ecommerce/)
 
-**Repository:** [View Source Code](YOUR_GITHUB_REPOSITORY_LINK)
+**Repository:** [View Source Code](https://github.com/saisingh7781/NEXORA-MARKET-Ecommerce)
 
 ---
 
