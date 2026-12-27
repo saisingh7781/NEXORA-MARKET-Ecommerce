@@ -8,7 +8,7 @@ NEXORA MARKET combines modern marketplace design with dynamic product
 discovery, intelligent cart management, personalized collections and
 persistent browser storage — without relying on frontend frameworks.
 
-![NEXORA MARKET Homepage](screenshots/homepage.png)
+![NEXORA MARKET Homepage](homepage.png)
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
@@ -117,43 +117,43 @@ Development Internship at InternCircle**.
 
 ### Homepage
 
-![Homepage](screenshots/homepage.png)
+![Homepage](homepage.png)
 
 ### Product Collections
 
-![Collections](screenshots/collections.png)
+![Collections](collections.png)
 
 ### Trending Products
 
-![Trending Products](screenshots/trending-products.png)
+![Trending Products](trending-products.png)
 
 ### Best Sellers
 
-![Best Sellers](screenshots/best-sellers.png)
+![Best Sellers](best-sellers.png)
 
 ### Product Quick View
 
-![Quick View](screenshots/product-quick-view.png)
+![Quick View](product-quick-view.png)
 
 ### Shopping Cart
 
-![Shopping Cart](screenshots/shopping-cart.png)
+![Shopping Cart](shopping-cart.png)
 
 ### Wishlist
 
-![Wishlist](screenshots/wishlist.png)
+![Wishlist](wishlist.png)
 
 ### Coupon Applied
 
-![Coupon](screenshots/coupon-applied.png)
+![Coupon](coupon-applied.png)
 
 ### Checkout
 
-![Checkout](screenshots/checkout.png)
+![Checkout](checkout.png)
 
 ### Responsive Mobile Interface
 
-![Mobile View](screenshots/mobile-view.png)
+![Mobile View](mobile-view.png)
 
 ---
 
